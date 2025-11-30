@@ -1,0 +1,3 @@
+Checks: '-*,modernize-*,performance-*,bugprone-*'
+WarningsAsErrors: ''
+HeaderFilterRegex: 'src/.*'

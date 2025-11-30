@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+build.*/
+bin/
+obj/
+out/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+*.ninja
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Logs and env
+*.log
+.env*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+
+# agent
+.codex/
+.claude/
+.specify/
+specs/
+
